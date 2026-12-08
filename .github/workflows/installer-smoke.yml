@@ -1,4 +1,5 @@
 name: Installer acceptance
+run-name: Installer acceptance ${{ inputs.version }} build ${{ inputs.build_revision }}
 
 on:
   workflow_dispatch:
